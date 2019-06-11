@@ -1,7 +1,7 @@
 =Albany GRS 001=
 
 ==Overview==
-[[https://github.com/eamclaren-ng/wikitest/blob/master/icon_overview.png|70px]]
+[[https://github.com/eamclaren-ng/wikitest/blob/master/icon_overview.png]]
 
 ==Procedures==
 [[https://github.com/eamclaren-ng/wikitest/blob/master/icon_procedures.png|thumb]]
