@@ -1,6 +1,6 @@
 ## Capital Region Station Books
 
-[[Albany|### Albany]] * [[Hudson|### Hudson]] * [[Schenectady|### Schenectady]] * [[Troy|### Troy]]
+[[Albany|# Albany]] * [[Hudson|# Hudson]] * [[Schenectady|# Schenectady]] * [[Troy|# Troy]]
 
 ### Albany
 [[GRS 001|Albany_GRS_001]]
