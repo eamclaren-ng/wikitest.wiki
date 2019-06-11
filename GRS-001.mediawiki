@@ -1,14 +1,16 @@
 =Albany GRS 001=
 
 ==Overview==
-[[https://github.com/eamclaren-ng/wikitest.wiki.git/img/img.png]]
+[[https://github.com/eamclaren-ng/wikitest/blob/master/icon_overview.png|70px]]
 
 ==Procedures==
+[[https://github.com/eamclaren-ng/wikitest/blob/master/icon_procedures.png|thumb]]
 * Inspection 1
 * Inspection 2
 * Inspection 3
 
 ==AOCs==
+[[https://github.com/eamclaren-ng/wikitest/blob/master/icon_aoc.png|frame]]
 * AOC 1
 * AOC 2
 * AOC 3
