@@ -4,13 +4,13 @@
 [[https://github.com/eamclaren-ng/wikitest/blob/master/icon_overview.png]]
 
 ==Procedures==
-[[https://github.com/eamclaren-ng/wikitest/blob/master/icon_procedures.png|thumb]]
+[[https://github.com/eamclaren-ng/wikitest/blob/master/icon_procedures.png]]
 * Inspection 1
 * Inspection 2
 * Inspection 3
 
 ==AOCs==
-[[https://github.com/eamclaren-ng/wikitest/blob/master/icon_aoc.png|frame]]
+[[https://github.com/eamclaren-ng/wikitest/blob/master/icon_aoc.png]]
 * AOC 1
 * AOC 2
 * AOC 3
