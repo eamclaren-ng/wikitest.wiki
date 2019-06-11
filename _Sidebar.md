@@ -1,4 +1,4 @@
-* Capital
-* Central
-* Mohawk Valley
-* Northeast
+* [[Capital|CapitalRegion]]
+* [[Central|CentralRegion]]
+* [[Mohawk Valley|MohawkValleyRegion]]
+* [[Northeast|NortheastRegion]]
