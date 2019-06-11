@@ -1,1 +1,1 @@
-Custom footer here
+This is the bottom of the page
