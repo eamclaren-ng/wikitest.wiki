@@ -1,6 +1,7 @@
 =Albany GRS 001=
 
 ==Overview==
+[[https://github.com/eamclaren-ng/wikitest.wiki.git/img/img.png]]
 
 ==Procedures==
 * Inspection 1
